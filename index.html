@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mark Jayson Lanuzo · Backend portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Optional: include Inter font for better typography (matches design system) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..700;1,14..32,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR (semantic header) -->
+  <header class="site-header">
+    <div class="container header-container">
+      <div class="logo">
+        <a href="index.html" class="logo-text">Mark Jayson Lanuzo</a>
+      </div>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-cta">
+        <a href="#featured-projects" class="btn btn-primary">View Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title">Backend Developer <span class="brand-highlight">| Java & Spring Boot</span></h1>
+          <p class="hero-subtitle">Building secure, scalable APIs with OAuth2, JWT, and modern cloud deployment.</p>
+          <div class="hero-actions">
+            <a href="#featured-projects" class="btn btn-primary btn-large">View Projects</a>
+            <a href="contact.html" class="btn btn-secondary btn-large">Contact Me</a>
+          </div>
+        </div>
+        <!-- optional minimal photo area, we can add a small accent if needed, but keep minimal -->
+        <div class="hero-visual"></div>
+      </div>
+    </section>
+
+    <!-- TECH STACK SECTION (badges/cards) -->
+    <section class="tech-section">
+      <div class="container">
+        <h2 class="section-title">tech stack</h2>
+        <div class="tech-grid">
+          <div class="tech-badge" style="--badge-color: var(--badge-html);">HTML5</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-css);">CSS3</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-js); color: #1a1a1a;">JavaScript</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-java);">Java</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-postgresql);">PostgreSQL</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-spring);">Spring Boot</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-docker);">Docker</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-github);">GitHub&nbsp;Pages</div>
+          <div class="tech-badge" style="--badge-color: var(--badge-render);">Render</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECTS SECTION -->
+    <section id="featured-projects" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">featured projects</h2>
+        <div class="project-card-grid">
+
+          <!-- Card 1: Secure REST API with JWT -->
+          <article class="project-card">
+            <h3 class="project-title">Secure REST API with JWT</h3>
+            <p class="project-description">OAuth2 resource server with JWT authentication, role-based endpoints, and PostgreSQL persistence. Fully tested.</p>
+            <div class="project-footer">
+              <a href="https://github.com/SonJaeMark/todo-api.git" class="btn btn-outline">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 2: Supabase Integration Project -->
+          <article class="project-card">
+            <h3 class="project-title">Supabase Integration</h3>
+            <p class="project-description">Real‑time backend using Supabase (Row Level Security, auth) connected to a Spring Boot service layer.</p>
+            <div class="project-footer">
+              <a href="https://github.com/SonJaeMark/JobMatchUp-sdg8-dbms.git" class="btn btn-outline">View Details</a>
+            </div>
+          </article>
+
+          <!-- Card 3: Dockerized Spring Boot Deployment -->
+          <article class="project-card">
+            <h3 class="project-title">Dockerized Spring Boot</h3>
+            <p class="project-description">Multi‑stage Dockerfile, CI‑ready, deployed on Render with environment config and PostgreSQL.</p>
+            <div class="project-footer">
+              <a href="https://github.com/SonJaeMark/ai-chatbot-demo.git" class="btn btn-outline">View Details</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="copyright">&copy; 2025 Mark Jayson Lanuzo · backend developer</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/SonJaeMark" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="mailto:jayson.lanuzo@dev.example">jayson.lanuzo@dev.example</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>
